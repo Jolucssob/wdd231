@@ -1,4 +1,3 @@
-
 // Importação dos dados dos lugares de Salvador
 import { lugares } from "../dados/lugares.mjs";
 
@@ -21,7 +20,10 @@ function exibirLugares() {
 
         const imagem = document.createElement("img");
         imagem.src = lugar.imagem;
-        imagem.alt = lugar.nome;
+
+        // Texto alternativo personalizado para acessibilidade
+        imagem.alt = lugar.alt || lugar.nome;
+
         imagem.width = 300;
         imagem.height = 200;
         imagem.loading = "lazy";
