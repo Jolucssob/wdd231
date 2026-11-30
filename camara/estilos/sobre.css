@@ -1,0 +1,178 @@
+/* ===================================
+   PÁGINA SOBRE - CÂMARA DE COMÉRCIO
+   =================================== */
+
+/* Mensagem de boas-vindas */
+
+#mensagem-visita {
+    background-color: #123b59;
+    color: #ffffff;
+    padding: 1rem;
+    border-radius: 8px;
+    text-align: center;
+    margin: 1rem 0 2rem;
+}
+
+/* Grade de lugares - Mobile */
+
+#lugares {
+    display: grid;
+    gap: 1.5rem;
+
+    grid-template-areas:
+        "lugar1"
+        "lugar2"
+        "lugar3"
+        "lugar4"
+        "lugar5"
+        "lugar6"
+        "lugar7"
+        "lugar8";
+}
+
+/* Cartões turísticos */
+
+.cartao-lugar {
+    background-color: #ffffff;
+    border: 1px solid #cbd5e1;
+    border-radius: 10px;
+    padding: 1rem;
+    overflow: hidden;
+    box-shadow: 0 3px 8px #0000001a;
+
+    display: grid;
+    gap: 0.75rem;
+
+    grid-template-areas:
+        "titulo"
+        "foto"
+        "endereco"
+        "descricao"
+        "botao";
+}
+
+.cartao-lugar h2 {
+    grid-area: titulo;
+    color: #123b59;
+    font-size: 1.3rem;
+    margin: 0;
+    text-align: center;
+}
+
+.cartao-lugar figure {
+    grid-area: foto;
+    margin: 0;
+    overflow: hidden;
+    border-radius: 6px;
+}
+
+.cartao-lugar img {
+    display: block;
+    width: 100%;
+    height: auto;
+    aspect-ratio: 3 / 2;
+    object-fit: cover;
+}
+
+.cartao-lugar address {
+    grid-area: endereco;
+    font-style: normal;
+    font-weight: 500;
+    color: #123b59;
+}
+
+.cartao-lugar p {
+    grid-area: descricao;
+    line-height: 1.6;
+    margin: 0;
+}
+
+/* Botão Saiba mais */
+
+.botao-saiba-mais {
+    grid-area: botao;
+    background-color: #123b59;
+    color: #ffffff;
+    border: none;
+    border-radius: 6px;
+    padding: 0.85rem;
+    cursor: pointer;
+    font-weight: 700;
+}
+
+.botao-saiba-mais:hover {
+    background-color: #305b73;
+}
+
+.botao-saiba-mais:focus-visible {
+    outline: 3px solid #123b59;
+    outline-offset: 3px;
+}
+
+/* Telas médias: 641px a 1024px */
+
+@media (min-width: 641px) {
+
+    #lugares {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+
+        grid-template-areas:
+            "lugar1 lugar2"
+            "lugar3 lugar4"
+            "lugar5 lugar6"
+            "lugar7 lugar8";
+    }
+
+    .cartao-lugar img {
+        transition: filter 0.3s ease,
+            transform 0.3s ease;
+    }
+}
+
+/* Telas grandes: 1025px ou mais */
+
+@media (min-width: 1025px) {
+
+    #lugares {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+
+        grid-template-areas:
+            "lugar1 lugar2 lugar3"
+            "lugar4 lugar5 lugar6"
+            "lugar7 lugar8 lugar8";
+    }
+
+    .cartao-lugar:last-child {
+        grid-template-columns: 1fr 1fr;
+
+        grid-template-areas:
+            "titulo titulo"
+            "foto endereco"
+            "foto descricao"
+            "botao botao";
+    }
+}
+
+/* Efeito somente em telas não móveis
+   com suporte ao mouse */
+
+@media (min-width: 641px) and (hover: hover) {
+
+    .cartao-lugar img:hover {
+        transform: scale(1.05);
+        filter: brightness(1.1);
+    }
+}
+
+/* Acessibilidade: redução de movimento */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .cartao-lugar img {
+        transition: none;
+    }
+
+    .cartao-lugar img:hover {
+        transform: none;
+    }
+}
