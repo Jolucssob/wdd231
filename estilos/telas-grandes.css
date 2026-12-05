@@ -1,0 +1,32 @@
+@media (min-width: 768px) {
+    nav {
+        flex-direction: row;
+        display: flex;
+    }
+
+    #lista-cursos {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 10px;
+
+    }
+
+    #menu-toggle {
+        display: none;
+    }
+
+    main {
+        display: grid;
+        grid-template-columns: 3fr 3fr;
+        gap: 20px;
+    }
+
+    h1 {
+        grid-column: 1 / -1;
+    }
+
+    .cursos-certificacao {
+        grid-column: 1 / -1;
+    }
+
+}
