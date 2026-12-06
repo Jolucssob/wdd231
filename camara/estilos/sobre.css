@@ -5,7 +5,7 @@
 /* Mensagem de boas-vindas */
 
 #mensagem-visita {
-    background-color: #123b59;
+    background-color: #0a92f3;
     color: #ffffff;
     padding: 1rem;
     border-radius: 8px;
@@ -34,11 +34,11 @@
 
 .cartao-lugar {
     background-color: #ffffff;
-    border: 1px solid #cbd5e1;
+    border: 1px solid #6595cf;
     border-radius: 10px;
     padding: 1rem;
     overflow: hidden;
-    box-shadow: 0 3px 8px #0000001a;
+    box-shadow: 0 3px 8px #4b0c0c1a;
 
     display: grid;
     gap: 0.75rem;
