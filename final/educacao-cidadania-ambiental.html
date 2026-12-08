@@ -1,13 +1,145 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="pt-BR">
 
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+
+    <title>Educação Ambiental | EcoSalvador</title>
+
+    <meta name="description" content="Educação ambiental, sustentabilidade e cidadania em Salvador.">
+
+    <meta name="author" content="José Lucas da Silva Sobrinho">
+
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Educação Ambiental | EcoSalvador">
+    <meta property="og:description" content="Educação ambiental, sustentabilidade e cidadania em Salvador.">
+    <meta property="og:url" content="https://jolucssob.github.io/wdd231/final/educacao-cidadania-ambiental.html">
+    <meta property="og:image" content="https://jolucssob.github.io/wdd231/final/imagens/ecosalvador.webp">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&family=Open+Sans:wght@400;600&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="estilos/ecosalvador.css">
+    <link rel="icon" href="imagens/favicon.ico">
+
+    <script src="scripts/navegacao.js" defer></script>
 </head>
 
 <body>
+
+    <header>
+        <h1>EcoSalvador</h1>
+        <p>Conhecer, Educar e Preservar</p>
+
+        <button type="button" class="menu-toggle" aria-expanded="false" aria-label="Abrir menu de navegação">
+            ☰
+        </button>
+    </header>
+
+    <nav>
+        <ul class="nav__links">
+            <li>
+                <a href="index.html" class="nav__link">
+                    Início
+                </a>
+            </li>
+
+            <li>
+                <a href="biodiversidade.html" class="nav__link">
+                    Biodiversidade
+                </a>
+            </li>
+
+            <li>
+                <a href="educacao-cidadania-ambiental.html" class="nav__link" aria-current="page">
+                    Educação Ambiental
+                </a>
+            </li>
+        </ul>
+    </nav>
+
+    <main>
+        <section>
+            <h2>Educação Ambiental</h2>
+
+            <p>A educação ambiental é fundamental para a
+                conscientização e o desenvolvimento de práticas
+                sustentáveis. Aqui você encontrará informações
+                sobre a importância da educação ambiental em
+                Salvador e como ela pode contribuir para a
+                preservação do meio ambiente.</p>
+        </section>
+        <section>
+            <h2>Cidadania e Sustentabilidade</h2>
+
+            <p> A preservação ambiental mantém o equilíbrio dos ecossistemas, protege a biodiversidade e garante
+                serviços
+                essenciais como água limpa, solo fértil e regulação do clima. Sem áreas naturais protegidas, a qualidade
+                de vida para as futuras gerações fica comprometida.</p>
+        </section>
+        <section>
+            <h2>Participe do EcoSalvador</h2>
+
+            <form action="agradecimento.html" method="get">
+
+                <label for="perfil">Perfil do participante:</label>
+
+                <select id="perfil" name="perfil" required>
+                    <option value="">Selecione</option>
+                    <option value="Estudante">Estudante</option>
+                    <option value="Professor">Professor</option>
+                    <option value="Comunidade">Comunidade</option>
+                </select>
+
+                <label for="interesse">Área de interesse:</label>
+
+                <select id="interesse" name="interesse" required>
+                    <option value="">Selecione</option>
+                    <option value="Fauna">Fauna</option>
+                    <option value="Flora">Flora</option>
+                    <option value="Sustentabilidade">Sustentabilidade</option>
+                </select>
+
+                <label for="atividade">Atividade preferida:</label>
+
+                <select id="atividade" name="atividade" required>
+                    <option value="">Selecione</option>
+                    <option value="Palestra">Palestra</option>
+                    <option value="Oficina">Oficina</option>
+                    <option value="Visita educativa">Visita educativa</option>
+                </select>
+
+                <label for="sugestoes">Sugestões:</label>
+
+                <textarea id="sugestoes" name="sugestoes" rows="4"
+                    placeholder="Escreva sua sugestão sem incluir dados pessoais"></textarea>
+
+                <button type="submit">Enviar participação</button>
+
+            </form>
+
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 EcoSalvador. Todos os direitos reservados.</p>
+
+        <p>
+            <a href="atribuicoes.html">
+                Atribuições e Referências
+            </a>
+        </p>
+        <p>
+            <a href="https://youtu.be/m3I4Fe1d1Gw" target="_blank" rel="noopener noreferrer">
+                Vídeo de apresentação do projeto
+            </a>
+        </p>
+    </footer>
 
 </body>
 

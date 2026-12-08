@@ -48,7 +48,7 @@ header {
 
 header h1 {
     font-family: var(--fonte-titulos);
-    font-size: 2.5rem;
+    font-size: 1.8rem;
     margin: 0;
 }
 
@@ -96,7 +96,9 @@ nav a {
     text-decoration: none;
 }
 
-
+nav a[aria-current="page"] {
+    border-bottom: 3px solid var(--verde-floresta);
+}
 
 /* Conteúdo principal */
 
@@ -152,6 +154,15 @@ figcaption {
     font-weight: 600;
 }
 
+main>figure {
+    margin-bottom: 1.5rem;
+}
+
+main a {
+    color: var(--verde-floresta);
+    font-weight: 600;
+}
+
 /* Rodapé */
 
 footer {
@@ -165,9 +176,64 @@ footer p {
     margin: 0.3rem 0;
 }
 
+footer a {
+    color: var(--branco);
+}
+
 /* Telas médias e grandes */
 
+/* Catálogo de espécies */
 
+#catalogo-especies {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 1rem;
+}
+
+.especie-card {
+    background-color: var(--areia);
+    border: 1px solid var(--verde-floresta);
+    border-radius: 8px;
+    padding: 1rem;
+}
+
+/* Telas médias e grandes */
+/* Formulário de participação */
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 0.8rem;
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+form label {
+    font-weight: 600;
+    color: var(--verde-floresta);
+}
+
+form select,
+form textarea {
+    width: 100%;
+    padding: 0.8rem;
+    border: 1px solid var(--verde-floresta);
+    border-radius: 6px;
+    font-family: var(--fonte-textos);
+    font-size: 1rem;
+    background-color: var(--areia);
+    color: var(--verde-escuro);
+}
+
+form textarea {
+    resize: vertical;
+}
+
+form button {
+    padding: 1rem;
+    border-radius: 6px;
+    margin-top: 1rem;
+}
 
 @media screen and (min-width: 768px) {
 
@@ -191,4 +257,7 @@ footer p {
         flex-direction: row;
     }
 
+    #catalogo-especies {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
 }

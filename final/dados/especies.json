@@ -1,0 +1,107 @@
+[
+    {
+        "id": 1,
+        "nome": "Socozinho",
+        "nomeCientifico": "Butorides striata",
+        "categoria": "Fauna",
+        "habitat": "Margens de rios, lagoas, manguezais e outras áreas úmidas"
+    },
+    {
+        "id": 2,
+        "nome": "Pardal",
+        "nomeCientifico": "Passer domesticus",
+        "categoria": "Fauna",
+        "habitat": "Áreas urbanas, praças arborizadas, telhados e peridomicílios"
+    },
+    {
+        "id": 3,
+        "nome": "Sabiá-laranjeira",
+        "nomeCientifico": "Turdus rufiventris",
+        "categoria": "Fauna",
+        "habitat": "Áreas urbanas, parques, jardins e áreas de vegetação nativa"
+    },
+    {
+        "id": 4,
+        "nome": "Piaçava",
+        "nomeCientifico": "Attalea funifera",
+        "categoria": "Flora",
+        "habitat": "Mata Atlântica e restingas"
+    },
+    {
+        "id": 5,
+        "nome": "Mangue Vermelho",
+        "nomeCientifico": "Rhizophora mangle",
+        "categoria": "Flora",
+        "habitat": "Manguezais, estuários e áreas costeiras"
+    },
+    {
+        "id": 6,
+        "nome": "Mangabeira",
+        "nomeCientifico": "Hancornia speciosa",
+        "categoria": "Flora",
+        "habitat": "Restingas e solos arenosos"
+    },
+    {
+        "id": 7,
+        "nome": "Ouriço-preto",
+        "nomeCientifico": "Chaetomys subspinosus",
+        "categoria": "Fauna",
+        "habitat": "Mata Atlântica"
+    },
+    {
+        "id": 8,
+        "nome": "Murici",
+        "nomeCientifico": "Byrsonima sericea",
+        "categoria": "Flora",
+        "habitat": "Restingas e matas"
+    },
+    {
+        "id": 9,
+        "nome": "Preguiça-de-coleira",
+        "nomeCientifico": "Bradypus torquatus",
+        "categoria": "Fauna",
+        "habitat": "Florestas da Mata Atlântica"
+    },
+    {
+        "id": 10,
+        "nome": "Amescla",
+        "nomeCientifico": "Protium heptaphyllum",
+        "categoria": "Flora",
+        "habitat": "Matas e restingas"
+    },
+    {
+        "id": 11,
+        "nome": "Sagui-do-nordeste",
+        "nomeCientifico": "Callithrix jacchus",
+        "categoria": "Fauna",
+        "habitat": "Fragmentos florestais"
+    },
+    {
+        "id": 12,
+        "nome": "Cajueiro",
+        "nomeCientifico": "Anacardium occidentale",
+        "categoria": "Flora",
+        "habitat": "Restingas e áreas costeiras"
+    },
+    {
+        "id": 13,
+        "nome": "Lagarto-da-restinga",
+        "nomeCientifico": "Ameivula abaetensis",
+        "categoria": "Fauna",
+        "habitat": "Restingas arenosas"
+    },
+    {
+        "id": 14,
+        "nome": "Pau-pombo",
+        "nomeCientifico": "Tapirira guianensis",
+        "categoria": "Flora",
+        "habitat": "Matas e restinga"
+    },
+    {
+        "id": 15,
+        "nome": "Rã-do-folhiço",
+        "nomeCientifico": "Allobates olfersioides",
+        "categoria": "Fauna",
+        "habitat": "Solo de florestas úmidas"
+    }
+]

@@ -1,13 +1,105 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="pt-BR">
 
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+
+    <title>Biodiversidade | EcoSalvador</title>
+
+    <meta name="description" content="Conheça espécies da fauna e da flora de Salvador e seus habitats.">
+
+    <meta name="author" content="José Lucas da Silva Sobrinho">
+
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Biodiversidade | EcoSalvador">
+    <meta property="og:description" content="Catálogo de espécies da fauna e flora regional.">
+    <meta property="og:url" content="https://jolucssob.github.io/wdd231/final/biodiversidade.html">
+    <meta property="og:image" content="https://jolucssob.github.io/wdd231/final/imagens/ecosalvador.webp">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&family=Open+Sans:wght@400;600&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="estilos/ecosalvador.css">
+    <link rel="icon" href="imagens/favicon.ico">
+
+    <script src="scripts/navegacao.js" defer></script>
+    <script type="module" src="scripts/biodiversidade.js"></script>
 </head>
 
 <body>
+
+    <header>
+        <h1>EcoSalvador</h1>
+        <p>Conhecer, Educar e Preservar</p>
+
+        <button type="button" class="menu-toggle" aria-expanded="false" aria-label="Abrir menu de navegação">
+            ☰
+        </button>
+    </header>
+
+    <nav>
+        <ul class="nav__links">
+            <li>
+                <a href="index.html" class="nav__link">
+                    Início
+                </a>
+            </li>
+
+            <li>
+                <a href="biodiversidade.html" class="nav__link" aria-current="page">
+                    Biodiversidade
+                </a>
+            </li>
+
+            <li>
+                <a href="educacao-cidadania-ambiental.html" class="nav__link">
+                    Educação Ambiental
+                </a>
+            </li>
+        </ul>
+    </nav>
+
+    <main>
+        <section>
+            <h2>Catálogo de espécies</h2>
+
+            <p id="ultima-consulta"></p>
+
+            <div id="catalogo-especies"></div>
+        </section>
+    </main>
+
+    <dialog id="modal-especie" aria-labelledby="titulo-modal">
+
+        <h2 id="titulo-modal">Detalhes da espécie</h2>
+
+        <div id="conteudo-modal"></div>
+
+        <button type="button" id="fechar-modal">
+            Fechar
+        </button>
+
+    </dialog>
+
+    <footer>
+        <p>&copy; 2026 EcoSalvador. Todos os direitos reservados.</p>
+
+        <p>
+            <a href="atribuicoes.html">
+                Atribuições e Referências
+            </a>
+        </p>
+        <p>
+            <a href="https://youtu.be/m3I4Fe1d1Gw" target="_blank" rel="noopener noreferrer">
+                Vídeo de apresentação do projeto
+            </a>
+        </p>
+    </footer>
 
 </body>
 

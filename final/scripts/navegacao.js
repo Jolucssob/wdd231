@@ -3,5 +3,6 @@ addEventListener('DOMContentLoaded', () => {
     const navLinks = document.querySelector('nav');
     navToggle.addEventListener('click', () => {
         navLinks.classList.toggle('aberto');
+        navToggle.setAttribute('aria-expanded', navLinks.classList.contains('aberto'));
     });
 });
